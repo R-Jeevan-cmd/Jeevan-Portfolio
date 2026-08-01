@@ -46,7 +46,7 @@ const Career = () => {
             <div className="career-info-right">
               <h3>2022 - 2026</h3>
               <p>
-                Pursuing Computer Science and Engineering with specialization in
+                Pursuing Computer Science &amp; Engineering with specialization in
                 Artificial Intelligence and Machine Learning. CGPA: 8.6.
               </p>
             </div>
@@ -59,11 +59,27 @@ const Career = () => {
               </div>
             </div>
             <div className="career-info-right">
-              <h3>2026</h3>
+              <h3>Feb 2026 – May 2026</h3>
               <p>
                 Integrated GenAI APIs to enhance Android app interactions and
                 improved performance by optimizing API calls and modularizing
                 features.
+              </p>
+            </div>
+          </div>
+          <div className="career-info-box">
+            <div className="career-info-left">
+              <div className="career-role">
+                <h4>AI &amp; Data Science Intern</h4>
+                <h5>XYlofy AI</h5>
+              </div>
+            </div>
+            <div className="career-info-right">
+              <h3>Jun 2026 – Jul 2026</h3>
+              <p>
+                Worked on AI, Machine Learning, Data Analysis, and Data Visualization
+                projects. Built data-driven solutions using real-world datasets and
+                analytical techniques.
               </p>
             </div>
           </div>
