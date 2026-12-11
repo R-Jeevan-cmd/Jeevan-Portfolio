@@ -83,6 +83,23 @@ const Career = () => {
               </p>
             </div>
           </div>
+          <div className="career-info-box">
+            <div className="career-info-left">
+              <div className="career-role">
+                <h4>Technology Apprentice</h4>
+                <h5>Standard Chartered Bank</h5>
+              </div>
+            </div>
+            <div className="career-info-right">
+              <h3>Sep 2026 – Present</h3>
+              <p>
+                Working within the Cyber Defence Centre (CDC),
+                investigating security alerts, analyzing potential
+                threats, supporting incident response, and exploring
+                AI-driven cybersecurity automation.
+              </p>
+            </div>
+          </div>  
         </div>
       </div>
     </div>
